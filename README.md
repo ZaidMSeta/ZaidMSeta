@@ -1,6 +1,6 @@
-## Hi, I'm Zaid 👋
+## Hi, I'm Zaid!
 
-3rd-year Computer Science (Co-op) student at McMaster. I build backend services, data tooling, and automation that replaces manual work, and I ship it to real users.
+3rd-year Computer Science (Co-op) student @ McMaster. I build backend services, data tooling, and automation that replaces manual work.
 
 ### Now
 - **Web Developer @ Ressam Gardens**: built and maintain a 10-page React site through weekly client reviews
@@ -23,7 +23,7 @@
 - Built FastAPI + PostgreSQL endpoints and shipped an iOS reminders feature in Swift for a skincare-tech startup
 
 ### Stack
-Go · Python · TypeScript · SQL · React · FastAPI · PostgreSQL · Playwright · GitHub Actions · Docker
+Python · Go · TypeScript · SQL · React · FastAPI · PostgreSQL
 
 ### Contact
 [Portfolio](https://zaid-seta-portfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/zaidseta/) · [Email](mailto:zaidmseta@gmail.com)
